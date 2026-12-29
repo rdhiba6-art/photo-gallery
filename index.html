@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="image">Hover over an image below to display here.</div>
+
+  <div class="gallery">
+    <img
+      class="preview"
+      alt="Mountain view at sunrise"
+      src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+      onmouseover="upDate(this)"
+      onmouseout="undo()"
+    >
+    <img
+      class="preview"
+      alt="Calm ocean waves"
+      src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+      onmouseover="upDate(this)"
+      onmouseout="undo()"
+    >
+    <img
+      class="preview"
+      alt="Forest trail in autumn"
+      src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80"
+      onmouseover="upDate(this)"
+      onmouseout="undo()"
+    >
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

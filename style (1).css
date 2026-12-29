@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+#image {
+  width: 575px;
+  height: 350px;
+  line-height: 350px;
+  margin: 0 auto 25px;
+  background-color: #8e68ff;
+  background-image: url('');
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  text-align: center;
+  font-size: 150%;
+  border: 2px solid #222;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.preview {
+  width: 160px;
+  height: 110px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid #222;
+}
