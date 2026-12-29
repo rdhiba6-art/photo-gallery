@@ -1,7 +1,5 @@
 function upDate(previewPic) {
-  console.log("upDate triggered");
-  console.log("alt:", previewPic.alt, "src:", previewPic.src);
-
+  console.log("upDate triggered:", previewPic.alt, previewPic.src);
   const imageDiv = document.getElementById("image");
   imageDiv.style.backgroundImage = "url('" + previewPic.src + "')";
   imageDiv.innerHTML = previewPic.alt;
@@ -10,5 +8,13 @@ function upDate(previewPic) {
 function undo() {
   const imageDiv = document.getElementById("image");
   imageDiv.style.backgroundImage = "url('')";
-  imageDiv.innerHTML = "Hover over an image below to display here.";
+  imageDiv.innerHTML = "Hover over or focus on an image below to display here.";
+}
+
+function addTabFocus() {
+  console.log("addTabFocus triggered");
+  const images = document.querySelectorAll(".preview");
+  for (let i = 0; i < images.length; i++) {
+    images[i].setAttribute("tabindex", "0");
+  }
 }
